@@ -1,4 +1,4 @@
-const matricula = {
+/*const matricula = {
     nome: "",
     telefone: "",
     email: "",
@@ -11,7 +11,7 @@ const matricula = {
     data: "",
     origem: "website"
 }
-
+*/
 /*
 fetch("/api/matricula", {
    method: "POST",
