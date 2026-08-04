@@ -345,6 +345,10 @@ HERO SECTION
         min-height: auto;
 
         padding: 80px 20px;
+
+        background-position: 85% center;
+
+        background-size: cover;
     }
 
     .hero-container {
@@ -370,6 +374,15 @@ HERO SECTION
 
         flex-wrap: wrap;
     }
+
+    .fade-in {
+
+        opacity: 1;
+
+        transform: none;
+    }
+
+    
 
 }
 
